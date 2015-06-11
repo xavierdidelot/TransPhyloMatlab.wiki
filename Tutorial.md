@@ -1,4 +1,4 @@
-This tutorial should only take a few minutes to complete and will guide you through the basics of how to use the `TransPhylo` software. All the commands of this tutorial are found in the file `tutorial.m`.
+This tutorial should only take a few minutes to complete and will guide you through the basics of how to use the TransPhylo software. All the commands of this tutorial are found in the file `tutorial.m`.
 
 # Step 1: simulate an outbreak #
 
@@ -37,7 +37,7 @@ The outbreak object contains two interrelated components: a transmission tree an
 plotBothTree(outbreak);
 ```
 
-![https://transphylo.googlecode.com/svn/wiki/1.png](https://transphylo.googlecode.com/svn/wiki/1.png)
+![https://raw.githubusercontent.com/xavierdidelot/TransPhylo/wiki/1.png](https://raw.githubusercontent.com/xavierdidelot/TransPhylo/wiki/1.png)
 
 Or you may extract and plot just the transmission tree:
 
@@ -45,7 +45,7 @@ Or you may extract and plot just the transmission tree:
 plotTTree(ttreeFromFullTree(outbreak));
 ```
 
-![https://transphylo.googlecode.com/svn/wiki/2.png](https://transphylo.googlecode.com/svn/wiki/2.png)
+![https://raw.githubusercontent.com/xavierdidelot/TransPhylo/wiki/2.png](https://raw.githubusercontent.com/xavierdidelot/TransPhylo/wiki/2.png)
 
 Or you may extract and plot just the phylogenetic tree:
 
@@ -53,7 +53,7 @@ Or you may extract and plot just the phylogenetic tree:
 plotPTree(ptreeFromFullTree(outbreak));
 ```
 
-![https://transphylo.googlecode.com/svn/wiki/3.png](https://transphylo.googlecode.com/svn/wiki/3.png)
+![https://raw.githubusercontent.com/xavierdidelot/TransPhylo/wiki/3.png](https://raw.githubusercontent.com/xavierdidelot/TransPhylo/wiki/3.png)
 
 # Step 3: inference of transmission tree given a phylogeny #
 
@@ -81,7 +81,7 @@ The log-prior and log-likelihood values are stored in the pTTree and pPTree memb
 plot([result(:).pTTree]+[result(:).pPTree]);
 ```
 
-![https://transphylo.googlecode.com/svn/wiki/4.png](https://transphylo.googlecode.com/svn/wiki/4.png)
+![https://raw.githubusercontent.com/xavierdidelot/TransPhylo/wiki/4.png](https://raw.githubusercontent.com/xavierdidelot/TransPhylo/wiki/4.png)
 
 To plot the trace of a parameter, for example beta:
 
@@ -89,7 +89,7 @@ To plot the trace of a parameter, for example beta:
 plot([result(:).beta])
 ```
 
-![https://transphylo.googlecode.com/svn/wiki/5.png](https://transphylo.googlecode.com/svn/wiki/5.png)
+![https://raw.githubusercontent.com/xavierdidelot/TransPhylo/wiki/5.png](https://raw.githubusercontent.com/xavierdidelot/TransPhylo/wiki/5.png)
 
 To plot the posterior distribution of probability to be the source case, based on the second half of the MCMC:
 
@@ -97,15 +97,15 @@ To plot the posterior distribution of probability to be the source case, based o
 hist([result(end/2:end).source],1:10);
 ```
 
-![https://transphylo.googlecode.com/svn/wiki/6.png](https://transphylo.googlecode.com/svn/wiki/6.png)
+![https://raw.githubusercontent.com/xavierdidelot/TransPhylo/wiki/6.png](https://raw.githubusercontent.com/xavierdidelot/TransPhylo/wiki/6.png)
 
-To plot the configuration after tthe first half of the MCMC:
+To plot the configuration after the first half of the MCMC:
 
 ```
 plotBothTree(result(end/2).tree);
 ```
 
-![https://transphylo.googlecode.com/svn/wiki/7.png](https://transphylo.googlecode.com/svn/wiki/7.png)
+![https://raw.githubusercontent.com/xavierdidelot/TransPhylo/wiki/7.png](https://raw.githubusercontent.com/xavierdidelot/TransPhylo/wiki/7.png)
 
 # Step 5: beyond this tutorial #
 
