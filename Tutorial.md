@@ -109,7 +109,7 @@ plotBothTree(result(end/2).tree);
 
 # Step 5: beyond this tutorial #
 
-This tutorial provided an overview of how `TransPhylo` can be used on a simulated dataset. To apply to a real dataset, the phylogeny can be read from a Newick file using the command:
+This tutorial provided an overview of how TransPhylo can be used on a simulated dataset. To apply to a real dataset, the phylogeny can be read from a Newick file using the command:
 
 ```
 ptree=readPTree(filename);
