@@ -1,4 +1,4 @@
-This tutorial should only take a few minutes to complete and will guide you through the basics of how to use the TransPhylo software. All the commands of this tutorial are found in the file `tutorial.m`.
+This tutorial should only take a few minutes to complete and will guide you through the basics of how to use the TransPhyloMatlab software. All the commands of this tutorial are found in the file `tutorial.m`.
 
 # Step 1: simulate an outbreak #
 
@@ -37,7 +37,7 @@ The outbreak object contains two interrelated components: a transmission tree an
 plotBothTree(outbreak);
 ```
 
-![https://raw.githubusercontent.com/wiki/xavierdidelot/TransPhylo/1.png](https://raw.githubusercontent.com/wiki/xavierdidelot/TransPhylo/1.png)
+![https://raw.githubusercontent.com/wiki/xavierdidelot/TransPhyloMatlab/1.png](https://raw.githubusercontent.com/wiki/xavierdidelot/TransPhyloMatlab/1.png)
 
 Or you may extract and plot just the transmission tree:
 
@@ -45,7 +45,7 @@ Or you may extract and plot just the transmission tree:
 plotTTree(ttreeFromFullTree(outbreak));
 ```
 
-![https://raw.githubusercontent.com/wiki/xavierdidelot/TransPhylo/2.png](https://raw.githubusercontent.com/wiki/xavierdidelot/TransPhylo/2.png)
+![https://raw.githubusercontent.com/wiki/xavierdidelot/TransPhyloMatlab/2.png](https://raw.githubusercontent.com/wiki/xavierdidelot/TransPhyloMatlab/2.png)
 
 Or you may extract and plot just the phylogenetic tree:
 
@@ -53,7 +53,7 @@ Or you may extract and plot just the phylogenetic tree:
 plotPTree(ptreeFromFullTree(outbreak));
 ```
 
-![https://raw.githubusercontent.com/wiki/xavierdidelot/TransPhylo/3.png](https://raw.githubusercontent.com/wiki/xavierdidelot/TransPhylo/3.png)
+![https://raw.githubusercontent.com/wiki/xavierdidelot/TransPhyloMatlab/3.png](https://raw.githubusercontent.com/wiki/xavierdidelot/TransPhyloMatlab/3.png)
 
 # Step 3: inference of transmission tree given a phylogeny #
 
@@ -81,7 +81,7 @@ The log-prior and log-likelihood values are stored in the pTTree and pPTree memb
 plot([result(:).pTTree]+[result(:).pPTree]);
 ```
 
-![https://raw.githubusercontent.com/wiki/xavierdidelot/TransPhylo/4.png](https://raw.githubusercontent.com/wiki/xavierdidelot/TransPhylo/4.png)
+![https://raw.githubusercontent.com/wiki/xavierdidelot/TransPhyloMatlab/4.png](https://raw.githubusercontent.com/wiki/xavierdidelot/TransPhyloMatlab/4.png)
 
 To plot the trace of a parameter, for example beta:
 
@@ -89,7 +89,7 @@ To plot the trace of a parameter, for example beta:
 plot([result(:).beta])
 ```
 
-![https://raw.githubusercontent.com/wiki/xavierdidelot/TransPhylo/5.png](https://raw.githubusercontent.com/wiki/xavierdidelot/TransPhylo/5.png)
+![https://raw.githubusercontent.com/wiki/xavierdidelot/TransPhyloMatlab/5.png](https://raw.githubusercontent.com/wiki/xavierdidelot/TransPhyloMatlab/5.png)
 
 To plot the posterior distribution of probability to be the source case, based on the second half of the MCMC:
 
@@ -97,7 +97,7 @@ To plot the posterior distribution of probability to be the source case, based o
 hist([result(end/2:end).source],1:10);
 ```
 
-![https://raw.githubusercontent.com/wiki/xavierdidelot/TransPhylo/6.png](https://raw.githubusercontent.com/wiki/xavierdidelot/TransPhylo/6.png)
+![https://raw.githubusercontent.com/wiki/xavierdidelot/TransPhyloMatlab/6.png](https://raw.githubusercontent.com/wiki/xavierdidelot/TransPhyloMatlab/6.png)
 
 To plot the configuration after the first half of the MCMC:
 
@@ -105,11 +105,11 @@ To plot the configuration after the first half of the MCMC:
 plotBothTree(result(end/2).tree);
 ```
 
-![https://raw.githubusercontent.com/wiki/xavierdidelot/TransPhylo/7.png](https://raw.githubusercontent.com/wiki/xavierdidelot/TransPhylo/7.png)
+![https://raw.githubusercontent.com/wiki/xavierdidelot/TransPhyloMatlab/7.png](https://raw.githubusercontent.com/wiki/xavierdidelot/TransPhyloMatlab/7.png)
 
 # Step 5: beyond this tutorial #
 
-This tutorial provided an overview of how TransPhylo can be used on a simulated dataset. To apply to a real dataset, the phylogeny can be read from a Newick file using the command:
+This tutorial provided an overview of how TransPhyloMatlab can be used on a simulated dataset. To apply to a real dataset, the phylogeny can be read from a Newick file using the command:
 
 ```
 ptree=readPTree(filename);
